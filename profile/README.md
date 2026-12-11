@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Scouting-Sint-Martinus-Breda-West/.github/main/profile/logo/logo-rond.svg" alt="Logo Scouting Sint Martinus" width="180">
+<img src="https://raw.githubusercontent.com/Scouting-Sint-Martinus-Breda-West/.github/main/logo/logo-rond.svg" alt="Logo Scouting Sint Martinus" width="180">
 
 # Scouting Sint Martinus Breda-West
 
