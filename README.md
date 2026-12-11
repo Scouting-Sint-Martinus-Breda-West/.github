@@ -8,27 +8,27 @@
 
 Scoutinggroep in Princenhage, Breda
 
-[🌐 Website](https://www.scoutingsintmartinus.nl/) · [📸 Instagram](https://www.instagram.com/scoutingsintmartinus/) · [👍 Facebook](https://www.facebook.com/scoutingsintmartinus/) · [✉️ Contact](https://www.scoutingsintmartinus.nl/contact/)
+[Website](https://www.scoutingsintmartinus.nl/) · [Instagram](https://www.instagram.com/scoutingsintmartinus/) · [Facebook](https://www.facebook.com/scoutingsintmartinus/) · [Contact](https://www.scoutingsintmartinus.nl/contact/)
 
 </div>
 
 ---
 
-## 👋 Welkom
+## Welkom
 
 Welkom op de GitHub-pagina van **Scouting Sint Martinus Breda-West**. Al sinds 1932 beleven kinderen, jongeren en volwassenen bij ons elke week avontuur, samenwerking en vriendschap. Ons clubhuis **De Dobbelsteen** staat aan de Doelen 36 in Breda.
 
 Hier op GitHub bouwen vrijwilligers van de groep aan digitale hulpmiddelen die het werk van leiding en bestuur makkelijker maken.
 
-## 🛠️ Waar we aan werken
+## Waar we aan werken
 
 | Project | Omschrijving | Status |
 | --- | --- | --- |
-| 📒 **Boekhoudprogramma** | Een eenvoudig boekhoudprogramma voor de groep en de speltakken: inkomsten, uitgaven en kasbeheer overzichtelijk bijhouden. | 🚧 In ontwikkeling |
+| **Boekhoudprogramma** | Een eenvoudig boekhoudprogramma voor de groep en de speltakken: inkomsten, uitgaven en kasbeheer overzichtelijk bijhouden. | In ontwikkeling |
 
-Meer projecten volgen!
+Meer projecten volgen binnenkort.
 
-## ⚜️ Onze speltakken
+## Onze speltakken
 
 | Speltak | Leeftijd | Groep |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ Meer projecten volgen!
 
 Zin om mee te doen? Je mag de eerste drie keer gratis meedraaien. Kijk op [onze website](https://www.scoutingsintmartinus.nl/inschrijven/) hoe je je inschrijft.
 
-## 🤝 Meehelpen
+## Meehelpen
 
 Ben je lid, ouder of oud-lid en wil je meebouwen? Neem contact op met de beheerders van deze organisatie of via [onze contactpagina](https://www.scoutingsintmartinus.nl/contact/).
 
