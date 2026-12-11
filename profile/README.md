@@ -1,12 +1,14 @@
-<img src="https://raw.githubusercontent.com/Scouting-Sint-Martinus-Breda-West/.github/main/logo/logo-rond.svg" alt="Logo Scouting Sint Martinus" width="150" align="left">
+<img src="https://raw.githubusercontent.com/Scouting-Sint-Martinus-Breda-West/.github/main/logo/logo-rond.svg" alt="Logo Scouting Sint Martinus" width="130" align="left">
 
-# Scouting Sint Martinus Breda-West
+### Scouting Sint Martinus Breda-West
 
-**Sint Martinus, sinds 1932** · Scoutinggroep in Princenhage, Breda
+**Sint Martinus, sinds 1932**
+
+Scoutinggroep in Princenhage, Breda
 
 [Website](https://www.scoutingsintmartinus.nl/) · [Instagram](https://www.instagram.com/scoutingsintmartinus/) · [Facebook](https://www.facebook.com/scoutingsintmartinus/) · [Contact](https://www.scoutingsintmartinus.nl/contact/)
 
-<br clear="left">
+<br clear="all">
 
 
 ---
